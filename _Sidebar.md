@@ -45,5 +45,5 @@
 
 <h1>🤦‍♂️나의 고민</h1>
 <ul>
-<li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/%ED%8E%98%EC%9D%B4%EC%A7%95-%EC%84%B1%EB%8A%A5%EC%9D%84-%EB%86%92%EC%9D%BC-%EC%88%9C-%EC%97%86%EC%9D%84%EA%B9%8C%3F">페이징 성능을 높일 순 없을까?</a></li>
+<li><a href="https://github.com/liveforone/maybe_all_here/wiki/%ED%8E%98%EC%9D%B4%EC%A7%95-%EC%84%B1%EB%8A%A5%EC%9D%84-%EB%86%92%EC%9D%BC-%EC%88%9C-%EC%97%86%EC%9D%84%EA%B9%8C%3F">페이징 성능을 높일 순 없을까?</a></li>
 </ul>
