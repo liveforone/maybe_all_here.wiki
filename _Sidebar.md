@@ -1,19 +1,16 @@
 <h1><a href="https://github.com/liveforone/maybe_all_here/wiki/May-All-Here">Wiki<a/></h1>
 
-<h1>🚩프로젝트 소개</h1>
+<h1>프로젝트 진행 과정</h1>
 <ul>
-<li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EB%93%A4%EC%96%B4%EA%B0%80%EB%A9%B0">들어가며</a></li>
+<li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EB%93%A4%EC%96%B4%EA%B0%80%EB%A9%B0">프로젝트 소개와 들어가며</a></li>
+<li><a href="">프로젝트 진행 시 주의점</a></li>
+<li><a href="">프로젝트 마치며..(회고)</a></li>
 </ul>
 
 <h1>📃아키텍처와 프로젝트 설계</h1>
 <ul>
 <li><a href="">아키텍처 설계</a></li>
 <li><a href="">수익창출</a></li>
-</ul>
-
-<h1>프로젝트 진행 과정</h1>
-<ul>
-<li><a href="">프로젝트 진행 시 주의점</a></li>
 </ul>
 
 <h1>🏢도메인별 위키</h1>
