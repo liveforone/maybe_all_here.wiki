@@ -1,0 +1,44 @@
+<h1><a href="">Wiki<a/></h1>
+
+<h1>🚩프로젝트 소개</h1>
+<ul>
+<li><a href="">들어가며</a></li>
+</ul>
+
+<h1>📃아키텍처</h1>
+<ul>
+<li><a href="">아키텍처 설계</a></li>
+</ul>
+
+<h1>🏢도메인별 위키</h1>
+<ul>
+<li><a href="">회원서비스</a></li>
+</ul>
+
+<h1>비즈니스 문제 해결</h1>
+<ul>
+<li><a href="">장바구니는 비즈니스 밸류 창출에 도움이 되는가?</a></li>
+</ul>
+
+<h1>🖥데이터간 통신</h1>
+<ul>
+<li><a href="">데이터 통신 전략</a></li>
+<li><a href="">카프카 활용 전략</a></li>
+<li><a href="">Feign Client 활용 전략</a></li>
+<li><a href="">Kafka Command</a></li>
+</ul>
+
+<h1>📂데이터베이스 설계</h1>
+<ul>
+<li><a href="">데이터 베이스 설계 및 원칙</a></li>
+</ul>
+
+<h1>🎞Docker</h1>
+<ul>
+<li><a href="">Docker Config & Command</a></li>
+</ul>
+
+<h1>🤦‍♂️나의 고민</h1>
+<ul>
+<li><a href="https://github.com/liveforone/intelligent_bank_msa/wiki/%ED%8E%98%EC%9D%B4%EC%A7%95-%EC%84%B1%EB%8A%A5%EC%9D%84-%EB%86%92%EC%9D%BC-%EC%88%9C-%EC%97%86%EC%9D%84%EA%B9%8C%3F">페이징 성능을 높일 순 없을까?</a></li>
+</ul>
