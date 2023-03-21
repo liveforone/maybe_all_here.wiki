@@ -5,9 +5,15 @@
 <li><a href="">들어가며</a></li>
 </ul>
 
-<h1>📃아키텍처</h1>
+<h1>📃아키텍처와 프로젝트 설계</h1>
 <ul>
 <li><a href="">아키텍처 설계</a></li>
+<li><a href="">수익창출</a></li>
+</ul>
+
+<h1>프로젝트 진행 과정</h1>
+<ul>
+<li><a href="">프로젝트 진행 시 주의점</a></li>
 </ul>
 
 <h1>🏢도메인별 위키</h1>
@@ -16,7 +22,7 @@
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EB%A7%88%EC%9D%BC%EB%A6%AC%EC%A7%80-%EC%84%9C%EB%B9%84%EC%8A%A4">마일리지 서비스</a></li>
 </ul>
 
-<h1>비즈니스 문제 해결</h1>
+<h1>장애 시나리오와 비즈니스 문제 해결</h1>
 <ul>
 <li><a href="">장바구니는 비즈니스 밸류 창출에 도움이 되는가?</a></li>
 </ul>
@@ -27,6 +33,7 @@
 <li><a href="">카프카 활용 전략</a></li>
 <li><a href="">Feign Client 활용 전략</a></li>
 <li><a href="">Kafka Command</a></li>
+<li><a href="">Kafka 에러 및 주의사항</a></li>
 </ul>
 
 <h1>📂데이터베이스 설계</h1>
