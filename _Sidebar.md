@@ -1,6 +1,6 @@
 <h1><a href="https://github.com/liveforone/maybe_all_here/wiki/May-All-Here">Wiki<a/></h1>
 
-<h1>프로젝트 진행 과정</h1>
+<h1>✅프로젝트 진행 과정</h1>
 <ul>
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C%EC%99%80-%EB%93%A4%EC%96%B4%EA%B0%80%EB%A9%B0">프로젝트 소개와 들어가며</a></li>
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%A0%90">프로젝트 진행 시 주의점</a></li>
@@ -19,7 +19,7 @@
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EB%A7%88%EC%9D%BC%EB%A6%AC%EC%A7%80-%EC%84%9C%EB%B9%84%EC%8A%A4">마일리지 서비스</a></li>
 </ul>
 
-<h1>장애 시나리오와 비즈니스 문제 해결</h1>
+<h1>⚠장애 시나리오와 비즈니스 문제 해결</h1>
 <ul>
 <li><a href="">장바구니는 비즈니스 밸류 창출에 도움이 되는가?</a></li>
 </ul>
