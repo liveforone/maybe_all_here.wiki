@@ -12,7 +12,7 @@
 
 <h1>🏢도메인별 위키</h1>
 <ul>
-<li><a href="">회원서비스</a></li>
+<li><a href="https://github.com/liveforone/maybe_all_here/wiki/%ED%9A%8C%EC%9B%90-%EC%84%9C%EB%B9%84%EC%8A%A4">회원서비스</a></li>
 </ul>
 
 <h1>비즈니스 문제 해결</h1>
