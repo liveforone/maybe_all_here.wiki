@@ -3,7 +3,7 @@
 <h1>프로젝트 진행 과정</h1>
 <ul>
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EB%93%A4%EC%96%B4%EA%B0%80%EB%A9%B0">프로젝트 소개와 들어가며</a></li>
-<li><a href="">프로젝트 진행 시 주의점</a></li>
+<li><a href="https://github.com/liveforone/maybe_all_here/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%A0%90">프로젝트 진행 시 주의점</a></li>
 <li><a href="">프로젝트 마치며..(회고)</a></li>
 </ul>
 
