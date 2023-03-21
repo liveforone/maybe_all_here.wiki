@@ -28,7 +28,7 @@
 <ul>
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%86%B5%EC%8B%A0-%EC%A0%84%EB%9E%B5">데이터 통신 전략</a></li>
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EC%B9%B4%ED%94%84%EC%B9%B4-%ED%99%9C%EC%9A%A9-%EC%A0%84%EB%9E%B5">카프카 활용 전략</a></li>
-<li><a href="">Feign Client 활용 전략</a></li>
+<li><a href="https://github.com/liveforone/maybe_all_here/wiki/Feign-Client-%ED%99%9C%EC%9A%A9-%EC%A0%84%EB%9E%B5">Feign Client 활용 전략</a></li>
 <li><a href="">Kafka Command</a></li>
 <li><a href="">Kafka 에러 및 주의사항</a></li>
 </ul>
