@@ -13,6 +13,8 @@
 * 하나의 http request안에서 feign을 호출하게되면 같은 http method로 전이가 된다. 
 * 따라서 method가 다르다면 feign이 호출되지 않는다.
 * 이 부분을 놓치면 많은 에러를 경험하게 되니 주의하자.
+* 따라서 Feign client는 gateway의 fallback처럼 필요한 http method로 모두 구현해놓아야한다.
+* 해당 feign client의 메서드를 호출하는 함수가 어떤 http method인지 fallback처럼 확인하고 모두 구현하자.
 
 ## Feign client의 주의점이 적용되는 곳
 * 바로 circuit breaker의 fallback controller가 그러하다.
