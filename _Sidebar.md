@@ -20,9 +20,13 @@
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EC%83%81%EC%A0%90-%EC%84%9C%EB%B9%84%EC%8A%A4">상점 서비스</a></li>
 </ul>
 
-<h1>⚠장애 시나리오와 비즈니스 문제 해결</h1>
+<h1>💡비즈니스 문제 해결</h1>
 <ul>
 <li><a href="">장바구니는 비즈니스 밸류 창출에 도움이 되는가?</a></li>
+</ul>
+
+<h1>⚠장애 시나리오</h1>
+<ul>
 </ul>
 
 <h1>🖥데이터간 통신</h1>
