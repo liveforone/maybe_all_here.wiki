@@ -18,6 +18,7 @@
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%ED%9A%8C%EC%9B%90-%EC%84%9C%EB%B9%84%EC%8A%A4">회원서비스</a></li>
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EB%A7%88%EC%9D%BC%EB%A6%AC%EC%A7%80-%EC%84%9C%EB%B9%84%EC%8A%A4">마일리지 서비스</a></li>
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EC%83%81%EC%A0%90-%EC%84%9C%EB%B9%84%EC%8A%A4">상점 서비스</a></li>
+<li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EC%83%81%ED%92%88-%EC%84%9C%EB%B9%84%EC%8A%A4">상품 서비스</a></li>
 </ul>
 
 <h1>💡비즈니스 문제 해결</h1>
