@@ -37,7 +37,7 @@
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EC%B9%B4%ED%94%84%EC%B9%B4-%ED%99%9C%EC%9A%A9-%EC%A0%84%EB%9E%B5">카프카 활용 전략</a></li>
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/Feign-Client-%ED%99%9C%EC%9A%A9-%EC%A0%84%EB%9E%B5">Feign Client 활용 전략</a></li>
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/Kafka-Command">Kafka Command</a></li>
-<li><a href="">Kafka 에러 및 주의사항</a></li>
+<li><a href="https://github.com/liveforone/maybe_all_here/wiki/Kafka-%EC%A3%BC%EC%9A%94-%EC%97%90%EB%9F%AC-%EB%B0%8F-%EC%A3%BC%EC%9D%98-%EC%82%AC%ED%95%AD">Kafka 에러 및 주의사항</a></li>
 </ul>
 
 <h1>📂데이터베이스 설계</h1>
