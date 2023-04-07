@@ -27,6 +27,7 @@ docker network create --gateway 172.18.0.1 --subnet 172.18.0.0/16 네트워크�
 * mysql 이미지는 미리 pull되어있어야한다.
 * db를 생성할때에는 반드시 utf8 설정을 걸어준다.
 * 그렇지 않으면 한글이 깨져서 보이지 않는다...
+* 3307까지 로컬에서 사용하고 있기 때문에 3308포트부터 사용하여 포트포워딩 한다.
 ```
 docker run -d --name 이름 -e MYSQL_ROOT_PASSWORD=1111 -p 3308:3306 --network 네트워크명 mysql:latest
 
