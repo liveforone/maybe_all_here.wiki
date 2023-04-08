@@ -25,7 +25,7 @@
 
 <h1>💡비즈니스 문제 해결</h1>
 <ul>
-<li><a href="">장바구니는 비즈니스 밸류 창출에 도움이 되는가?</a></li>
+<li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0">비즈니스 문제 해결</a></li>
 </ul>
 
 <h1>⚠장애 시나리오</h1>
