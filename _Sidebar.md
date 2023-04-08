@@ -44,7 +44,7 @@
 
 <h1>📂데이터베이스 설계</h1>
 <ul>
-<li><a href="">데이터 베이스 설계 및 원칙</a></li>
+<li><a href="https://github.com/liveforone/maybe_all_here/wiki/DB-%EC%84%A4%EA%B3%84">데이터 베이스 설계 및 원칙</a></li>
 </ul>
 
 <h1>🎞Docker</h1>
