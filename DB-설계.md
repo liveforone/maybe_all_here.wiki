@@ -21,7 +21,7 @@ create table member (
     password varchar(100) not null,
     real_name varchar(255) not null,
     primary key (id)
-)
+);
 CREATE INDEX email_idx ON member (email);
 
 create table mileage (
@@ -29,7 +29,7 @@ create table mileage (
     email varchar(255) not null UNIQUE,
     mileage_point bigint not null,
     primary key (id)
-)
+);
 CREATE INDEX email_idx ON mileage (email);
 
 create table shop (
@@ -39,7 +39,7 @@ create table shop (
     shop_name varchar(255) not null,
     tel varchar(255) not null,
     primary key (id)
-)
+);
 CREATE INDEX email_idx ON shop (email);
 
 create table item (
@@ -52,7 +52,7 @@ create table item (
     shop_id bigint not null,
     title varchar(255) not null,
     primary key (id)
-)
+);
 CREATE INDEX shop_id_idx ON item (shop_id);
 CREATE INDEX title_idx ON item (title);
 
@@ -62,7 +62,7 @@ create table upload_file (
     item_id bigint,
     FOREIGN KEY (item_id) references item (id),
     primary key (id)
-)
+);
 
 create table orders (
     id bigint not null auto_increment,
@@ -75,7 +75,7 @@ create table orders (
     order_state varchar(255),
     total_price bigint not null,
     primary key (id)
-)
+);
 CREATE INDEX email_idx ON orders (email);
 
 create table review (
@@ -87,7 +87,7 @@ create table review (
     order_id bigint not null UNIQUE,
     recommend varchar(255) not null,
     primary key (id)
-)
+);
 CREATE INDEX order_id_idx ON review (order_id);
 CREATE INDEX item_id_idx ON review (item_id);
 ```
