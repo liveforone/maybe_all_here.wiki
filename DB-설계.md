@@ -7,12 +7,12 @@
 ## 데이터 베이스 생성 + 테이블 생성 및 변경 쿼리
 * item-service는 테이블이 두개이다.(item, uploadFile)
 ```
-CREATE DATABASE mah_user_db;
-CREATE DATABASE mah_mileage_db;
-CREATE DATABASE mah_shop_db;
-CREATE DATABASE mah_item_db;
-CREATE DATABASE mah_order_db;
-CREATE DATABASE mah_review_db;
+CREATE DATABASE mah_user;
+CREATE DATABASE mah_mileage;
+CREATE DATABASE mah_shop;
+CREATE DATABASE mah_item;
+CREATE DATABASE mah_order;
+CREATE DATABASE mah_review;
 
 create table member (
     id bigint not null auto_increment,
