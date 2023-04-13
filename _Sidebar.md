@@ -51,6 +51,11 @@
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/JWT%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EC%8B%9C%ED%81%90%EB%A6%AC%ED%8B%B0-%EC%97%86%EC%9D%B4-%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%ED%8C%8C%EC%8B%B1%ED%95%98%EA%B8%B0">Jwt 이용해 시큐리티없이 사용자 정보 파싱하기</a></li>
 </ul>
 
+<h1>리팩토링</h1>
+<ul>
+<li><a href="https://github.com/liveforone/maybe_all_here/wiki/Refactoring-v1.0">리팩토링 v1.0</a></li>
+</ul>
+
 <h1>🖥데이터간 통신</h1>
 <ul>
 <li><a href="https://github.com/liveforone/maybe_all_here/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%86%B5%EC%8B%A0-%EC%A0%84%EB%9E%B5">데이터 통신 전략</a></li>
