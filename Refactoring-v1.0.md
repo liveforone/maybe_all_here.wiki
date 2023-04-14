@@ -34,3 +34,6 @@
 this.object += 값
 this.object -= 값
 ```
+### 스타일 가이드 참조
+* 스타일 가이드에서도 도메인 모델 패턴의 장점에 대해 설명하며, 프로젝트 적용법에 대해 설명해놓았다.
+* [도메인 모델 패턴 - 스타일 가이드](https://github.com/liveforone/study/blob/main/%5B%EB%82%98%EB%A7%8C%EC%9D%98%20%EC%8A%A4%ED%83%80%EC%9D%BC%20%EA%B0%80%EC%9D%B4%EB%93%9C%5D/q.%20%EB%8F%84%EB%A9%94%EC%9D%B8%20%EB%AA%A8%EB%8D%B8%20%ED%8C%A8%ED%84%B4(%EB%8D%94%ED%8B%B0%EC%B2%B4%ED%82%B9).md)
