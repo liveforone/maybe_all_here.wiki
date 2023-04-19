@@ -3,6 +3,9 @@
 * 타 서비스를 대용량, 대규모 트래픽으로 조회한다면 Read Only DB를 사용한다.
 * 모든 서비스별로 DB가 구축되며, 모두 MySql을 사용한다.
 * 도커에서도 똑같이 모두 개별 DB를 구성한다.
+* 인덱스는 조회성능을 높이는 중요한 역할을 한다.
+* 좋은 인덱스는 아래 링크에 잘 기재해놓았다. 아래를 참고하여 인덱스를 건다.
+* [성능을 위한 좋은 인덱스](https://github.com/liveforone/study/blob/main/DB/p.%20%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%8B%A4%EC%96%91%ED%95%9C%20%EC%9D%B8%EB%8D%B1%EC%8A%A4.md)
 
 ## 데이터 베이스 생성 + 테이블 생성 및 변경 쿼리
 * item-service는 테이블이 두개이다.(item, uploadFile)
